@@ -1,0 +1,52 @@
+{
+  "slug": "saas-marketing-os",
+  "title": "SaaS Marketing OS",
+  "sourceRepo": "https://github.com/rahmanef63/template-saas-marketing-os",
+  "sourceCommit": "1406f247cb1ea865cfbdbc11fa31fa93a22c1a20",
+  "proposedTargetBranch": "staging",
+  "starterLineage": {
+    "repo": "https://github.com/rahmanef63/template-svelte-rust-starter",
+    "commit": "8ca1be2550b7b9fbfb7f972d8bcaa5c8794cd70d"
+  },
+  "portalListed": true,
+  "legacyLiveDemoSeparate": "https://saas-marketing-os-omega.vercel.app",
+  "runtimeRequirements": {
+    "rustBackend": "brand-pilot",
+    "systemLibs": [
+      "libwebp7"
+    ],
+    "node": ">=26.0.0",
+    "bun": "1.5.0",
+    "singleTemplateEnv": "PILOT_TEMPLATE=saas-marketing-os"
+  },
+  "schemaTables": {
+    "v1Count": 12,
+    "uncoveredCount": 7,
+    "v2TotalCount": 19,
+    "v1Tables": [
+      "saasPricing",
+      "saasFeatures",
+      "saasPosts",
+      "saasChangelog",
+      "saasCustomers",
+      "saasSubscriptions",
+      "saasLeads",
+      "saasIntegrations",
+      "saasAnalytics",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncoveredTables": [
+      "saasFeatureMatrix",
+      "saasUseCases",
+      "saasPricingMatrix",
+      "saasPricingFaq",
+      "subscribers",
+      "comment_threads",
+      "notion_docs"
+    ]
+  },
+  "paymentFeature": false,
+  "releaseState": "local-staging-prep-only"
+}

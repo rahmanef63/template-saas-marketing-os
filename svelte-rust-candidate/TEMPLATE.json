@@ -1,0 +1,13 @@
+{
+  "repo": "rahmanef63/template-saas-marketing-os",
+  "slug": "saas-marketing-os",
+  "foreignSlug": "personal-brand-os",
+  "title": "SaaS Marketing OS",
+  "baseMainSha": "1406f247cb1ea865cfbdbc11fa31fa93a22c1a20",
+  "candidateSourceCommit": "8c2741f",
+  "branch": "staging",
+  "additivePath": "svelte-rust-candidate",
+  "licenseAdded": false,
+  "priorCandidate": "5843ba61744e1288d1b2983d2e24b4cb7d59aeb2",
+  "repositoryId": 1256522152
+}
