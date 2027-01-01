@@ -5,14 +5,36 @@
     /^\/(setup|admin|dashboard)(\/|$)/.test(page.url.pathname) || page.status !== 200,
   );
   let canonical = $derived(data.origin + page.url.pathname);
+  const softwareSchemaHtml = '<scr' + 'ipt type="application/ld+json">' + "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"SaaS Marketing OS\",\"description\":\"Headless SaaS marketing site and growth-ops dashboard template by Rahman Fakhru.\",\"url\":\"https://os-saas.rahmanef.com/\",\"applicationCategory\":\"BusinessApplication\",\"operatingSystem\":\"Web\",\"isAccessibleForFree\":true,\"author\":{\"@type\":\"Person\",\"name\":\"Rahman Fakhru\",\"url\":\"https://rahmanef.com\"}}" + '</scr' + 'ipt>';
 </script>
 
 <svelte:head>
   {#if internal}<meta name="robots" content="noindex, nofollow" />
   {:else}<link rel="canonical" href={canonical} /><meta
+      property="og:type"
+      content="website"
+    /><meta
+      property="og:site_name"
+      content="SaaS Marketing OS"
+    /><meta
+      property="og:title"
+      content="SaaS Marketing OS"
+    /><meta
+      property="og:description"
+      content="Headless SaaS marketing site and growth-ops dashboard template by Rahman Fakhru."
+    /><meta
       property="og:url"
       content={canonical}
-    /><meta property="og:locale" content="id_ID" />{/if}
+    /><meta property="og:locale" content="id_ID" /><meta
+      name="twitter:card"
+      content="summary_large_image"
+    /><meta
+      name="twitter:title"
+      content="SaaS Marketing OS"
+    /><meta
+      name="twitter:description"
+      content="Headless SaaS marketing site and growth-ops dashboard template by Rahman Fakhru."
+    />{@html softwareSchemaHtml}{/if}
 </svelte:head>
 {@render children()}
 
